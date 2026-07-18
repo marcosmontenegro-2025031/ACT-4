@@ -123,3 +123,4 @@ node dist/index.js
 ## Autor
 
 Actividad desarrollada como práctica académica para aplicar los conceptos de organización de proyectos en TypeScript, programación modular y manejo de estructuras de datos.
+
