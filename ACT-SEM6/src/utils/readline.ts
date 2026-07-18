@@ -12,3 +12,4 @@ export const rl = (pregunta: string): Promise<string> => {
         });
     });
 };
+
